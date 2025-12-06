@@ -16,10 +16,8 @@ function Nav() {
   return (
     <nav className="w-full bg-[#ff7070] shadow-md sticky top-0 z-50">
 
-      {/* MAIN NAV */}
       <div className="w-full flex items-center justify-between px-6 py-4">
 
-        {/* NAV ITEMS — Desktop + Tablet */}
         <ul className="hidden md:flex items-center justify-center 
                        w-[80%] lg:w-[85%] xl:w-[92%] 2xl:w-[95%]
                        gap-10 lg:gap-14 xl:gap-20">
@@ -33,7 +31,6 @@ function Nav() {
           ))}
         </ul>
 
-        {/* HAMBURGER ICON */}
         <button
           onClick={() => setOpen(!open)}
           className="block ml-auto md:block"
@@ -42,7 +39,6 @@ function Nav() {
         </button>
       </div>
 
-      {/* MOBILE DROPDOWN */}
       <div
         className={`md:hidden bg-[#ff8080] w-full transition-all duration-300 overflow-hidden ${
           open ? "max-h-40 py-3" : "max-h-0"
